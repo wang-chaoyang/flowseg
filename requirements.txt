@@ -1,0 +1,15 @@
+torch==2.5.1
+torchvision
+accelerate==1.15.0
+deepspeed==0.15.4
+diffusers==0.34.0
+transformers==5.7.0
+huggingface-hub
+timm
+einops
+omegaconf
+numpy
+pillow
+opencv-python
+tensorboard
+tqdm
